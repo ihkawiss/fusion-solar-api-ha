@@ -30,7 +30,7 @@ COPY src ./src
 COPY tsconfig.json ./
 
 # Build TypeScript
-RUN npm install -g typescript && \
+RUN npm install -g typescript@5 && \
     tsc && \
     npm uninstall -g typescript
 
